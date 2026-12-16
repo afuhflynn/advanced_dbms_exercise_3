@@ -2,6 +2,10 @@
 
 A normalized MySQL relational database implementation for the **Higher Institute of Technology, Business and Management Sciences (HITBAMAS)**, designed and built for **Advanced Database Management Systems (Exercise 3)**.
 
+## Our database design
+
+![MS Access Database design](./Database%20design.jpeg)
+
 ## Team Members
 * **Afuh Flynn Tembeng**
 * **Fombele Laura Nengu**
